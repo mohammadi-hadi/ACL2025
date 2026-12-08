@@ -1,13 +1,13 @@
 <div align="center">
 
-# Assessing the Reliability of LLMs Annotations — Project Page
+# Assessing the Reliability of LLMs Annotations: Project Page
 
 [![arXiv](https://img.shields.io/badge/arXiv-2507.13138-b31b1b.svg)](https://arxiv.org/abs/2507.13138)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 *Project website for the GeBNLP @ ACL 2025 paper on the reliability of LLM annotations for sexism detection.*
 
-**Live site:** [mohammadi-hadi.github.io/ACL2025](https://mohammadi-hadi.github.io/ACL2025/)
+**Live site:** [mohammadi.cv/ACL2025](https://mohammadi.cv/ACL2025/)
 
 </div>
 

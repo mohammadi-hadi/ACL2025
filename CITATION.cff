@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use materials from this project page, please cite the paper below."
-title: "Assessing the Reliability of LLMs Annotations — Project Page"
+title: "Assessing the Reliability of LLMs Annotations: Project Page"
 type: software
 license: MIT
 repository-code: "https://github.com/mohammadi-hadi/ACL2025"
-url: "https://mohammadi-hadi.github.io/ACL2025/"
+url: "https://mohammadi.cv/ACL2025/"
 authors:
   - family-names: "Mohammadi"
     given-names: "Hadi"
