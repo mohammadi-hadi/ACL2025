@@ -72,14 +72,14 @@ ACL2025/
 
 ## Related Work
 
-- [Explainable_Annotations_Reliability](https://github.com/mohammadi-hadi/Explainable_Annotations_Reliability) — code repository for this paper
-- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection) — transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
+- [Explainable_Annotations_Reliability](https://github.com/mohammadi-hadi/Explainable_Annotations_Reliability): code repository for this paper
+- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection): transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
 
 ## License
 
-Released under the MIT License — see [LICENSE](LICENSE). Bundled third-party assets (Bulma, Font Awesome, carousel/slider plugins) keep their own licenses.
+Released under the MIT License (see [LICENSE](LICENSE)). Bundled third-party assets (Bulma, Font Awesome, carousel/slider plugins) keep their own licenses.
 
 ## Contact
 
-- **Hadi Mohammadi** — Utrecht University
+- **Hadi Mohammadi**, Utrecht University
 - Website: [mohammadi.cv](https://mohammadi.cv)
