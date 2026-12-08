@@ -32,11 +32,16 @@ The page itself is plain HTML/CSS/JavaScript built on the Bulma-based academic p
 
 ```bibtex
 @inproceedings{mohammadi2025assessing,
-  title={Assessing the Reliability of LLMs Annotations in the Context of Demographic Bias and Model Explanation},
-  author={Mohammadi, Hadi and Shahedi, Tina and Mosteiro, Pablo and Poesio, Massimo and Bagheri, Robert A. and Giachanou, Anastasia},
-  booktitle={The 6th Workshop on Gender Bias in Natural Language Processing},
-  pages={92--104},
-  year={2025}
+  title     = {Assessing the Reliability of {LLM}s Annotations in the Context of Demographic Bias and Model Explanation},
+  author    = {Mohammadi, Hadi and Shahedi, Tina and Mosteiro, Pablo and Poesio, Massimo and Bagheri, Robert A. and Giachanou, Anastasia},
+  booktitle = {Proceedings of the 6th Workshop on Gender Bias in Natural Language Processing (GeBNLP)},
+  month     = aug,
+  year      = {2025},
+  address   = {Vienna, Austria},
+  publisher = {Association for Computational Linguistics},
+  pages     = {92--104},
+  doi       = {10.18653/v1/2025.gebnlp-1.9},
+  url       = {https://aclanthology.org/2025.gebnlp-1.9/}
 }
 ```
 
